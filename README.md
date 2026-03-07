@@ -142,12 +142,6 @@ const abdullah = {
 
 <br/>
 
-## 📈 Coding Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Abdullah2elsman&theme=tokyonight&hide_border=true&layout=compact" alt="Wakatime Stats" />
-</div>
-
 <br/>
 
 ## 🎯 Featured Projects
@@ -281,30 +275,38 @@ Technical proposal and web architecture for specialized care center management s
 ## 📊 GitHub Statistics & Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&exclude_repo=repo1,repo2" alt="Top Languages" height="180" />
+  
+![Abdullah's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+
 </div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah2elsman&repo=fast-react-pizza&theme=tokyonight&hide_border=true" alt="Pinned Repo" width="49%" />
-</div>
-
-### 📈 Contribution Graph
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah2elsman&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph" alt="Contribution Graph" width="98%" />
-</div>
-
-### 💡 Most Used Languages (Detailed)
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" alt="Language Donut" height="200" />
-</div>
-
-### ⚡ Recent Activity
 <div align="center">
   
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7)
+
+</div>
+
+### 📈 Contribution Activity
+
+<div align="center">
+  
+[![Abdullah's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Abdullah2elsman&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Abdullah2elsman)
+
+</div>
+
+### 💻 Development Stats
+
+<div align="center">
+
+| 📊 Metric | 📈 Value |
+|-----------|----------|
+| 🔥 Total Contributions | 127+ |
+| ⭐ Total Stars Earned | Check Profile |
+| 🔀 Total PRs | Growing |
+| 📦 Total Repositories | 10+ |
+| 🎯 Current Streak | Active Daily |
 
 </div>
 
@@ -364,22 +366,65 @@ graph LR
 
 <br/>
 
-## 📫 Let's Connect
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
+</div>
+
+## 📫 Let's Connect & Collaborate
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-elsman/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahelsman294@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdullah2elsman)
+<a href="https://www.linkedin.com/in/abdullah-elsman/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:abdullahelsman294@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/Abdullah2elsman">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://twitter.com/Abdullah2elsman">
+  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+</a>
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
+</div>
+
+<br/>
+
+### 💬 Open for Opportunities
+
+<div align="center">
+
+```diff
++ 🚀 Open to Full-Stack Development roles
++ 💼 Available for freelance projects
++ 🤝 Looking to collaborate on open source
++ 📚 Always eager to learn new technologies
++ 🌍 Remote work friendly
+```
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=120&section=footer&animation=twinkling" width="100%" />
 </div>
 
 <div align="center">
-  <i>⭐️ From <a href="https://github.com/Abdullah2elsman">Abdullah2elsman</a> - Let's build something amazing together!</i>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+%F0%9F%91%8B;Let's+build+something+amazing+together!;Feel+free+to+reach+out+anytime!+%F0%9F%9A%80" alt="Footer Typing" />
+</div>
+
+<div align="center">
+  <i>⭐️ From <a href="https://github.com/Abdullah2elsman">Abdullah2elsman</a> with 💜</i>
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="50">
 </div>
