@@ -266,13 +266,16 @@ Technical proposal and web architecture for specialized care center management s
 <div align="center">
 
 <a href="https://github.com/Abdullah2elsman">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="📊 GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="📊 GitHub Stats" width="48%" />
 </a>
-
 <a href="https://github.com/Abdullah2elsman">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="💻 Top Languages" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="💻 Top Languages" width="48%" />
 </a>
 
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" />
 </div>
 
 <br/>
@@ -293,14 +296,14 @@ Technical proposal and web architecture for specialized care center management s
 
 <br/>
 
-### 💻 GitHub Overview
+### � GoitHub Overview
 
 <div align="center">
 
 | 📊 Metric | 📈 Value |
 |-----------|----------|
 | 🔥 Total Contributions (2023-Present) | 127+ |
-| � Public R epositories | 10+ |
+| 📦 Public Repositories | 10+ |
 | 🎯 Current Streak | 2 Days |
 | 🏆 Longest Streak | 5 Days |
 | ⭐ Total Stars Earned | Growing |
@@ -315,7 +318,7 @@ Technical proposal and web architecture for specialized care center management s
 
 <div align="center">
 
-| � Achievement | 📅 Date | 🏢 Issuer |
+| 🏆 Achievement | 📅 Date | 🏢 Issuer |
 |---------------|---------|-----------|
 | ITI Full-Stack Web Development | 2025 | Information Technology Institute |
 | Software Engineering Degree | In Progress | Egyptian E-Learning University |
@@ -404,7 +407,7 @@ graph LR
 + 🚀 Open to Full-Stack Development roles
 + 💼 Available for freelance projects
 + 🤝 Looking to collaborate on open source
-+ � Alwnays eager to learn new technologies
++ 📚 Always eager to learn new technologies
 + 🌍 Remote work friendly
 ```
 
