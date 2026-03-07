@@ -266,7 +266,7 @@ Technical proposal and web architecture for specialized care center management s
 <div align="center">
 
 <a href="https://github.com/Abdullah2elsman">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="📊 GitHub Stats" width="48%" />
+   📊 GitHub Stats"
 </a>
 
 <a href="https://github.com/Abdullah2elsman">
