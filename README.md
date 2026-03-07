@@ -265,13 +265,13 @@ Technical proposal and web architecture for specialized care center management s
 
 <div align="center">
 
-<a href="https://github.com/Abdullah2elsman">
-   📊 GitHub Stats"
-</a>
+<h3 href="https://github.com/Abdullah2elsman">
+   📊 GitHub Stats
+</h3>
 
-<a href="https://github.com/Abdullah2elsman">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="💻 Top Languages" width="48%" />
-</a>
+<h3 href="https://github.com/Abdullah2elsman">
+  💻 Top Languages
+</h3>
 
 </div>
 
