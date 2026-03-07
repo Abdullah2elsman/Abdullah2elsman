@@ -264,20 +264,44 @@ Technical proposal and web architecture for specialized care center management s
 ## 📊 GitHub Statistics & Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="180" />
+  
+<a href="https://github.com/Abdullah2elsman">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" width="48%" />
+</a>
+<a href="https://github.com/Abdullah2elsman">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="48%" />
+</a>
+
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" width="70%" />
 </div>
+
+<br/>
 
 ### 📈 Contribution Activity
 
 <div align="center">
   <a href="https://github.com/Abdullah2elsman">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah2elsman&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="98%" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah2elsman&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%" />
   </a>
+</div>
+
+### 💻 Quick Stats
+
+<div align="center">
+
+| 📊 Metric | 📈 Value |
+|-----------|----------|
+| 🔥 Total Contributions (2023-Present) | 127+ |
+| 📦 Public Repositories | 10+ |
+| 🎯 Current Streak | 2 Days |
+| 🏆 Longest Streak | 5 Days |
+| ⭐ Total Stars Earned | Growing |
+
 </div>
 
 <br/>
