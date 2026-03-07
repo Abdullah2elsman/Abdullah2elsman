@@ -1,10 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=200&section=header&text=Abdullah%20Elsman&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=gradient" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=250&section=header&text=Abdullah%20Elsman&fontSize=80&fontAlignY=40&animation=twinkling&fontColor=gradient" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&width=800&height=100&lines=Full-Stack+Developer+%7C+Software+Engineer;Building+Scalable+Web+Applications;Passionate+About+Clean+Code+%26+Innovation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=800&lines=Full-Stack+Developer+%7C+Software+Engineer;Building+Scalable+Web+Applications;Passionate+About+Clean+Code+%26+Innovation" alt="Typing SVG" />
 </div>
+
+<br/>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Abdullah2elsman&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
