@@ -266,11 +266,11 @@ Technical proposal and web architecture for specialized care center management s
 <div align="center">
 
 <a href="https://github.com/Abdullah2elsman">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="📊 GitHub Stats" width="48%" />
 </a>
 
 <a href="https://github.com/Abdullah2elsman">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="💻 Top Languages" width="48%" />
 </a>
 
 </div>
@@ -278,7 +278,7 @@ Technical proposal and web architecture for specialized care center management s
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" width="70%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="🔥 GitHub Streak" width="70%" />
 </div>
 
 <br/>
