@@ -264,20 +264,31 @@ Technical proposal and web architecture for specialized care center management s
 ## 📊 GitHub Statistics & Analytics
 
 <div align="center">
-  
-<a href="https://github.com/Abdullah2elsman">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" width="48%" />
-</a>
-<a href="https://github.com/Abdullah2elsman">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="48%" />
-</a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Abdullah2elsman&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true">
+  <img src="https://via.placeholder.com/495x195/1a1b27/70a5fd?text=GitHub+Stats+Loading..." alt="GitHub Stats" width="48%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah2elsman&layout=compact&theme=default&hide_border=true&langs_count=8">
+  <img src="https://via.placeholder.com/350x195/1a1b27/70a5fd?text=Top+Languages+Loading..." alt="Top Languages" width="48%" />
+</picture>
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" width="70%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=default&hide_border=true">
+  <img src="https://via.placeholder.com/600x200/1a1b27/70a5fd?text=GitHub+Streak+Loading..." alt="GitHub Streak" width="70%" />
+</picture>
+
 </div>
 
 <br/>
@@ -286,11 +297,13 @@ Technical proposal and web architecture for specialized care center management s
 
 <div align="center">
   <a href="https://github.com/Abdullah2elsman">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah2elsman&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah2elsman&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%" onerror="this.src='https://via.placeholder.com/1000x300/1a1b27/70a5fd?text=Contribution+Graph+Loading...'" />
   </a>
 </div>
 
-### 💻 Quick Stats
+<br/>
+
+### 💻 GitHub Overview
 
 <div align="center">
 
@@ -301,6 +314,8 @@ Technical proposal and web architecture for specialized care center management s
 | 🎯 Current Streak | 2 Days |
 | 🏆 Longest Streak | 5 Days |
 | ⭐ Total Stars Earned | Growing |
+| 👥 Followers | 3 |
+| 📍 Location | Egypt 🇪🇬 |
 
 </div>
 
