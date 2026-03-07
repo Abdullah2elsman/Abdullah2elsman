@@ -293,7 +293,7 @@ Technical proposal and web architecture for specialized care center management s
 
 <br/>
 
-### � GoitHub Overview
+### 💻 GitHub Overview
 
 <div align="center">
 
