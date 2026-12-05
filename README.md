@@ -146,7 +146,6 @@ A production training-centre management platform: batches and classes with train
 **Highlights:**
 - 180 API endpoints and 29 database migrations
 - Real-time updates over WebSockets
-- PHPUnit test suite
 </td>
 <td width="50%" valign="top">
 
@@ -202,34 +201,6 @@ A fully functional Database Management System built entirely with Bash scripting
 **Highlights:**
 - Pure Bash implementation
 - No external dependencies
-- Production-ready features
-
-</td>
-<td width="50%" valign="top">
-
-### 🏥 SaaS for Autism Centers
-<div align="center">
-  <img src="https://img.shields.io/badge/Status-In_Design-yellow?style=flat-square" />
-  <img src="https://img.shields.io/badge/Architecture-SaaS-purple?style=flat-square" />
-</div>
-
-Technical proposal and web architecture for specialized care center management system.
-
-**Tech Stack:** 
-- `System Design` `Architecture` `SaaS`
-- `Laravel` `React` `PostgreSQL`
-
-**Key Features:**
-- 🏢 Multi-tenant architecture
-- 👥 Patient management system
-- 📅 Scheduling & appointments
-- 📊 Analytics dashboard
-- 🔐 Role-based access control
-
-**Highlights:**
-- Scalable architecture
-- Security-first design
-- Comprehensive documentation
 
 </td>
 </tr>
@@ -251,8 +222,6 @@ Technical proposal and web architecture for specialized care center management s
 | ITI Graduate – 9-Month Intensive Program | Oct 2025 – Aug 2026 | Information Technology Institute (ITI) |
 | Cyber Security Summer Training | Jul – Aug 2022 | Information Technology Institute (ITI) |
 | Instructor (Volunteer) | Mar – May 2025 | GDG – EELU Sohag |
-| Problem Solving (Advanced) | 2024 | Self-Study |
-| Linux System Administration | 2024 | Self-Study |
 
 </div>
 
@@ -270,9 +239,6 @@ Technical proposal and web architecture for specialized care center management s
 </a>
 <a href="https://github.com/Abdullah2elsman">
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://twitter.com/Abdullah2elsman">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
 </a>
 
 </div>
@@ -305,9 +271,6 @@ Technical proposal and web architecture for specialized care center management s
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=120&section=footer&animation=twinkling" width="100%" />
 </div>
 
-<div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=800&lines=Laravel+%26+PHP+Backend+Developer;Full-Stack+capable+%7C+Vue+%26+JavaScript;Building+Clean+APIs+%26+Real+Systems" alt="Typing SVG" />
-</div>
 
 <div align="center">
   <i>⭐️ From <a href="https://github.com/Abdullah2elsman">Abdullah2elsman</a> with 💜</i>
