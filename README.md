@@ -255,49 +255,6 @@ Technical proposal and web architecture for specialized care center management s
 
 <br/>
 
-## 💼 What I'm Working On
-
-<div align="center">
-
-```mermaid
-graph LR
-    A[Learning] --> B[Microservices]
-    A --> C[System Design]
-    A --> D[Advanced React]
-    E[Building] --> F[SaaS Platform]
-    E --> G[Open Source]
-    H[Exploring] --> I[Cloud Services]
-    H --> J[DevOps]
-```
-
-</div>
-
-<br/>
-
-## 🌟 Skills Proficiency
-
-<div align="center">
-
-| Skill | Proficiency |
-|-------|-------------|
-| React.js & Redux | ⭐⭐⭐⭐⭐ 90% |
-| JavaScript/ES6+ | ⭐⭐⭐⭐⭐ 85% |
-| PHP & Laravel | ⭐⭐⭐⭐☆ 80% |
-| Node.js | ⭐⭐⭐⭐☆ 75% |
-| MySQL/MongoDB | ⭐⭐⭐⭐☆ 80% |
-| C++ | ⭐⭐⭐⭐☆ 75% |
-| Linux & Bash | ⭐⭐⭐⭐⭐ 85% |
-| Git & GitHub | ⭐⭐⭐⭐⭐ 90% |
-| System Design | ⭐⭐⭐☆☆ 65% |
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</div>
-
 ## 📫 Let's Connect & Collaborate
 
 <div align="center">
