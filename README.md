@@ -240,56 +240,6 @@ Technical proposal and web architecture for specialized care center management s
   <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
 </div>
 
-## 📊 GitHub Statistics & Analytics
-
-<div align="center">
-
-<h3 href="https://github.com/Abdullah2elsman">
-   📊 GitHub Stats
-</h3>
-
-<h3 href="https://github.com/Abdullah2elsman">
-  💻 Top Languages
-</h3>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah2elsman&theme=tokyonight&hide_border=true&stroke=0000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="🔥 GitHub Streak" width="70%" />
-</div>
-
-<br/>
-
-### 📈 Contribution Activity
-
-<div align="center">
-  <a href="https://github.com/Abdullah2elsman">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah2elsman&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%" />
-  </a>
-</div>
-
-<br/>
-
-### 💻 GitHub Overview
-
-<div align="center">
-
-| 📊 Metric | 📈 Value |
-|-----------|----------|
-| 🔥 Total Contributions (2023-Present) | 127+ |
-| 📦 Public Repositories | 10+ |
-| 🎯 Current Streak | 2 Days |
-| 🏆 Longest Streak | 5 Days |
-| ⭐ Total Stars Earned | Growing |
-| 👥 Followers | 3 |
-| 📍 Location | Egypt 🇪🇬 |
-
-</div>
-
-<br/>
-
 ## 🎓 Certifications & Achievements
 
 <div align="center">
