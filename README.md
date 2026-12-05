@@ -32,10 +32,10 @@
 const abdullah = {
     location: "Egypt 🇪🇬",
     education: "Software Engineering @ EELU",
-    currentRole: "ITI Trainee | Full-Stack Developer",
+    currentRole: "Laravel & PHP Backend Developer",
     
     workingOn: {
-        frontend: "React.js with Redux Toolkit",
+        frontend: "React.js & JavaScript",
         backend: "Laravel & Node.js APIs",
         learning: "Microservices Architecture"
     },
