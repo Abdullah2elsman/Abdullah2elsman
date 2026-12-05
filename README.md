@@ -31,7 +31,7 @@
 ```javascript
 const abdullah = {
     location: "Egypt 🇪🇬",
-    education: "Software Engineering @ EELU",
+    education: "Information Technology @ EELU",
     currentRole: "ITI Graduate | Backend Engineering",
     
     workingOn: {
@@ -247,8 +247,10 @@ Technical proposal and web architecture for specialized care center management s
 
 | 🏆 Achievement | 📅 Date | 🏢 Issuer |
 |---------------|---------|-----------|
-| Open Source Application Development | Oct 2025 – Aug 2026 | Information Technology Institute (ITI) |
-| B.Sc. Software Engineering | 2021 – 2025 | Egyptian E-Learning University |
+| B.Sc. in Information Technology | Oct 2021 – Jun 2025 | Egyptian E-Learning University |
+| ITI Graduate – 9-Month Intensive Program | Oct 2025 – Aug 2026 | Information Technology Institute (ITI) |
+| Cyber Security Summer Training | Jul – Aug 2022 | Information Technology Institute (ITI) |
+| Instructor (Volunteer) | Mar – May 2025 | GDG – EELU Sohag |
 | Problem Solving (Advanced) | 2024 | Self-Study |
 | Linux System Administration | 2024 | Self-Study |
 
