@@ -247,8 +247,8 @@ Technical proposal and web architecture for specialized care center management s
 
 | 🏆 Achievement | 📅 Date | 🏢 Issuer |
 |---------------|---------|-----------|
-| ITI Full-Stack Web Development | 2025 | Information Technology Institute |
-| Software Engineering Degree | In Progress | Egyptian E-Learning University |
+| Open Source Application Development | Oct 2025 – Aug 2026 | Information Technology Institute (ITI) |
+| B.Sc. Software Engineering | 2021 – 2025 | Egyptian E-Learning University |
 | Problem Solving (Advanced) | 2024 | Self-Study |
 | Linux System Administration | 2024 | Self-Study |
 
