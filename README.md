@@ -55,20 +55,6 @@ const abdullah = {
 
 <br clear="right"/>
 
-## 💼 Professional Experience
-
-<div align="center">
-
-| Role | Organization | Duration | Focus |
-|------|-------------|----------|-------|
-| 🎓 **Software Engineering Student** | Egyptian E-Learning University | 2022 - Present | Full-Stack Development |
-| 💻 **ITI Trainee** | Information Technology Institute | 2025 - Present | Web Development Track |
-| 🚀 **Freelance Developer** | Self-Employed | 2024 - Present | Web Applications & Automation |
-
-</div>
-
-<br/>
-
 ## 💻 Tech Stack & Skills
 
 <div align="center">
