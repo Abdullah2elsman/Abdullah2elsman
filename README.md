@@ -122,30 +122,31 @@ const abdullah = {
 <tr>
 <td width="50%" valign="top">
 
-### 🍕 Fast React Pizza
+### 🚀 Gateway — Training Centre Platform
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Live-success?style=flat-square" />
-  <img src="https://img.shields.io/badge/React-18.2-blue?style=flat-square&logo=react" />
+  <img src="https://img.shields.io/badge/Laravel-11-red?style=flat-square&logo=laravel" />
+  <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react" />
 </div>
 
-A modern, responsive pizza ordering application with real-time cart management and order tracking.
+A production training-centre management platform: batches and classes with trainee enrolment, per-session attendance, announcements with replies, and role-based access control.
 
 **Tech Stack:** 
-- `React` `Redux Toolkit` `Vite` `Tailwind CSS`
-- `React Router` `API Integration`
+- `Laravel 11` `PHP 8.2` `Sanctum` `Reverb (WebSockets)`
+- `React` `Vite` `Material UI` `Redux Toolkit`
 
 **Key Features:**
-- 🎨 Modern UI with Tailwind CSS
-- 🛒 Real-time cart management
-- 📍 Order tracking system
-- 📱 Fully responsive design
-- ⚡ Lightning-fast with Vite
+- 🎓 Batches, classes and trainee enrolment with levels
+- ✅ Per-session attendance and trainer transitions
+- 📢 Announcements with trainee replies and notifications
+- 🔐 Role and permission based access control
+- 📊 Dashboard with reporting
+- 🌐 Live at gatewaysystem.net
 
 **Highlights:**
-- State management with Redux Toolkit
-- Optimized performance
-- Clean code architecture
-
+- 180 API endpoints and 29 database migrations
+- Real-time updates over WebSockets
+- PHPUnit test suite
 </td>
 <td width="50%" valign="top">
 
