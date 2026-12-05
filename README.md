@@ -203,6 +203,34 @@ A fully functional Database Management System built entirely with Bash scripting
 - No external dependencies
 
 </td>
+<td width="50%" valign="top">
+
+### 🎓 Graduation Project — Course Platform
+<div align="center">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Laravel-11-red?style=flat-square&logo=laravel" />
+  <img src="https://img.shields.io/badge/PHP-8.2-777BB4?style=flat-square&logo=php" />
+</div>
+
+A course platform built as a team capstone: students enrol in courses and sit exams, every attempt stores the student's answers, and instructors and admins get result reports.
+
+**Tech Stack:** 
+- `Laravel 11` `PHP 8.2` `Passport` `Sanctum`
+- `REST API` `HTML/CSS/JS` `Google Sheets API`
+
+**Key Features:**
+- 🎓 Course enrolment with separate admin, instructor and student roles
+- 📝 Exams with multi-option questions and stored attempts
+- 📊 Result reports and dashboards for instructors and admins
+- 📄 Excel and PDF export of results
+- 🖼️ File and image handling
+
+**Highlights:**
+- 83 API endpoints and 27 database migrations
+- Google Sheets integration
+- Team capstone project
+
+</td>
 </tr>
 </table>
 
