@@ -35,9 +35,8 @@ const abdullah = {
     currentRole: "ITI Graduate | Backend Engineering",
     
     workingOn: {
-        frontend: "React.js & JavaScript",
-        backend: "Laravel & Node.js APIs",
-        learning: "Microservices Architecture"
+        frontend: "JavaScript & TypeScript",
+        backend: "Laravel, Node.js & Django"
     },
     
     interests: [
@@ -46,12 +45,6 @@ const abdullah = {
         "Open Source",
         "Automation",
         "Problem Solving"
-    ],
-    
-    goals2026: [
-        "Contribute to major open source projects",
-        "Master system design patterns",
-        "Build production-ready SaaS applications"
     ],
     
     funFact: "I built a complete DBMS using only Bash! 🐚",
